@@ -1,8 +1,8 @@
 ﻿{
-    "latestVersion":  "1.2611.30.1037",
+    "latestVersion":  "1.2612.2.1033",
     "mandatory":  false,
-    "generatedUtc":  "2026-11-30T10:37:44Z",
+    "generatedUtc":  "2026-12-02T10:33:44Z",
     "releaseNotes":  "",
-    "downloadUrl":  "https://github.com/rcltechrepair/RCLTechERP-Updates/raw/refs/heads/main/Releases/RCLTechERP_1.2611.30.1037.exe",
-    "installerFileName":  "RCLTechERP_1.2611.30.1037.exe"
+    "downloadUrl":  "https://github.com/rcltechrepair/RCLTechERP-Updates/raw/refs/heads/main/Releases/RCLTechERP_1.2612.2.1033.exe",
+    "installerFileName":  "RCLTechERP_1.2612.2.1033.exe"
 }
